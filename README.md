@@ -31,8 +31,6 @@ flowchart LR
 
 ## Instalar
 
-O repositório é privado: use uma conta com acesso.
-
 ```bash
 git clone https://github.com/xCONEx/metodo-mongarde.git
 cp -R metodo-mongarde/skill/metodo-mongarde ~/.claude/skills/
