@@ -11,3 +11,8 @@
 | V5 | [SPOILER: meu app de investimentos gratuito por dentro | CARTEIRADA](https://youtu.be/qTeIs8BDEqg) |
 | V6 | [Como Criar E-mail Profissional GRÁTIS com Domínio Próprio utilizando Cloudflare| Ep. 3](https://youtu.be/c8p2NOrdIzY) |
 | artigo | [Como eu divido o trabalho entre Gemini, GPT, Claude e Grok](https://x.com/Mongarde/status/2133917486210818375) |
+| V7 | [Botei um CRM de WhatsApp DENTRO do sistema de restaurante](https://youtu.be/zwM9pROaXY8) |
+| V8 | [Larguei o OpenBot e fui pro Codex: olha no que deu](https://youtu.be/nIPWAnHCg78) |
+| V9 | [Coloquei o ALGORITMO DO X numa extensão e ela me HUMILHOU](https://youtu.be/e5NiHA0zSJA) |
+| V10 | [As 5 perguntas que eu faço antes da IA programar](https://youtu.be/TB-lmlRspPA) |
+| V11 | [Como fazer uma página que VENDE de verdade](https://youtu.be/8Rkj0pgg9Fk) |

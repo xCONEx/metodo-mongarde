@@ -36,3 +36,14 @@ Lições: mostrar como cada número é calculado; assumir limites (sem API ofici
 ## Antes e depois de um painel [V4]
 
 Painel com cara genérica → contexto + referência do Google + destino + pacote de SVGs → direção visual nova na primeira rodada, ainda com botões sem funcionar.
+
+## Rota Comanda, continuação [V7, V8, V10, V11]
+1. Atendimento ganhou a conversa de WhatsApp importada do ZapFlow.
+2. Os 11 fluxogramas viraram a aba Automações, editável.
+3. O projeto saiu do OpenBot para o Codex com uma pasta `docs`.
+4. Redesign com skills de ícones e referências: composição nos cards e logo.
+5. A auditoria das 5 perguntas levou a clientes, cozinha, entregas, equipe, financeiro e relatórios. Construídos de uma vez, ele avisa que pode ter saído errado e pretende ir módulo a módulo.
+6. Página de venda curta, com o produto no hero e simulação de pedido. Ainda com erro no carrinho.
+
+## Fila única da cozinha
+Balcão, mesa e totem precisam chegar na mesma fila da cozinha; um kanban com colunas por etapa anda sozinho, sem arrastar. [V7 18:00–21:00]

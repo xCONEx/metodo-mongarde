@@ -14,3 +14,9 @@
 
 ## Sem receita mágica
 Peça em poucas palavras, mostre o que está errado com print, ajuste. [V4 01:00–02:00]
+
+## Importar módulo seu
+Para o atendimento do restaurante, ele apontou o repositório do próprio CRM de WhatsApp (ZapFlow), mandou um print de onde a parte entra e pediu: "nada de simulado, baixe o repositório e implemente". Traga só a parte necessária (a conversa, não o funil). [V7 07:00–11:00]
+
+## Ritmo
+Construa o básico, faça um polimento visual para enxergar o projeto e siga. Sair com cara de IA na primeira rodada é aceitável. [V7 05:00–06:00, 22:00]

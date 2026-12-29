@@ -4,7 +4,7 @@ Skill para criar produtos com IA pelo método do [Matheus Mongarde](https://www.
 
 > **"Nunca pelo código, sempre pela lógica."**
 
-Feita a partir de 6 vídeos públicos e de um artigo dele, lidos em dezembro de 2026. Texto próprio; não é material oficial.
+Feita a partir de 11 vídeos públicos e de um artigo dele, lidos em dezembro de 2026. Texto próprio; não é material oficial.
 
 ## O método
 
@@ -26,6 +26,7 @@ flowchart LR
 | 6. Visual | contexto, referência e onde quer chegar | [abrir](skill/metodo-mongarde/references/6-visual.md) |
 | 7. Revisão | conferir se a lógica fecha e testar | [abrir](skill/metodo-mongarde/references/7-revisao.md) |
 | 8. Divulgação e infra | construir em público, projeto aberto, custo zero | [abrir](skill/metodo-mongarde/references/8-divulgacao-infra.md) |
+| 9. Página que vende | curta, direcional, com depoimento real | [abrir](skill/metodo-mongarde/references/9-pagina-que-vende.md) |
 
 [Estudos de caso](skill/metodo-mongarde/references/estudos-de-caso.md): o sistema de restaurante (entrega, endereço, estoque, salão) e o Carteirada.
 

@@ -20,3 +20,13 @@ Traço limpo, composição, tipografia e cores pensadas; ícones próprios; grá
 A referência serve de direção. Não copie marca, texto ou tela de outro produto.
 
 Tema pronto no estilo dele: skill `estilo-mongarde`.
+
+## Tirar a cara de IA [V8]
+- Entregue ferramentas como referência: ícones prontos ([Lucide](https://github.com/lucide-icons/lucide), [Tabler](https://github.com/tabler/tabler-icons), [Phosphor](https://github.com/phosphor-icons/core)), a skill [antiwebslop](https://github.com/cesaroeduardo/antiwebslop), a skill `estilo-mongarde` e prints de telas boas. [V8 18:00–23:00]
+- Diga o que não quer: emoji como ícone, card solto ou só empilhado, cor neon. Diga o que quer: composição dentro do card e tudo conectado. [V8 21:00–27:00]
+- Descreva o público e o que ele exige (ex.: idosos pedem letra grande e contraste). Ele conta que declara esse público para afastar o neon; pedir a restrição direto também funciona. [V8 24:00–27:00, 31:00]
+- Não mande ler uma biblioteca inteira de skill só para achar um ícone: gasta cota. Aponte o que usar. [V8 32:00–34:00]
+- Edite ajustes pequenos em um editor visual, sem gastar cota (ele usa o [PageCraft](https://github.com/matheusmongarde/pagecraft)). [V8 18:00, V11 17:00]
+
+## Imagens
+Para ilustração, transforme uma foto de referência em pintura e gere **todas as peças no mesmo chat**, inclusive a versão de celular, para manter o conjunto. Ele usa o Gemini. [V10 34:00–38:00]

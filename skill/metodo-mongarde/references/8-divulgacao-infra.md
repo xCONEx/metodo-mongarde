@@ -24,3 +24,13 @@ Serve para **receber**; enviar como o domínio exige outro serviço. Gaste o que
 
 ## Avisos para produto financeiro
 Deixe claro que não há recomendação de investimento, que os dados de exemplo são de exemplo, mostre como cada conta é feita e de onde vêm os números. Não coloque credencial pessoal em projeto aberto. [V5 00:00–12:00]
+
+## Ferramenta própria como isca [V9]
+A X-Nota (extensão que dá nota ao rascunho antes de postar) saiu do algoritmo público do X. O que vale copiar:
+- Construção: print de um produto parecido + link do repositório oficial + pedido curto; o visual foi ajustado depois. [V10 01:00–04:00]
+- Ela não posta sozinha; quem publica é a pessoa. Use a API oficial, porque o resto pode dar banimento. [V9 00:00–02:00]
+- A nota é estimativa e o algoritmo muda: diga isso. [V9 01:00, descrição]
+- Ofereça também o caminho sem instalar nada (mandar o repositório para a sua IA). [V9 12:00]
+
+## Dependência de terceiros
+Projeto que raspa dados de outro site quebra quando o site muda, e ele diz que não é certo fazer. [V9 10:00–11:00]

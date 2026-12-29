@@ -17,3 +17,13 @@
 - **Ação com dinheiro pede aprovação** ou um limite de valor definido pelo dono. [V3 11:00]
 - **Menos atrito:** use o que o cliente já tem (localização do WhatsApp) e só peça ajuste no mapa quando houver dúvida. [V2 10:00–11:00]
 - **Fila com trava:** o primeiro que aceita leva; os outros são avisados. [V1 19:00]
+
+## As 5 perguntas
+Antes de programar, passe cada módulo, aba e card por: **para quê, para quando, para quem, para onde e por quê**. [V10 09:00–12:00]
+
+- Peça como auditoria: "percorra o painel como alguém que trabalha no restaurante e, para cada função, diga o momento de uso, quem age e para onde o trabalho segue". [V10 11:00]
+- Peça a resposta antes da construção. Leia, discorde do que não faz sentido e só então mande fazer. Ex.: ele recusou validar venda no WhatsApp antes de existir a aba de clientes. [V10 16:00–18:00]
+- Botão ou canal que existe só no desenho (ex.: totem) precisa ser construído ou sair do escopo. [V10 17:00]
+
+## Regras que o dono edita
+Se o sistema vai para outra pessoa, transforme os fluxogramas em um módulo de **automações**: regras visíveis na tela, que se criam, editam e excluem sem mexer em código. [V7 11:00–14:00]
